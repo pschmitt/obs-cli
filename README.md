@@ -1,5 +1,7 @@
 # 🎬🎥 OBS CLI
 
+[![circus](https://build.brkn.lol/badge/obs-cli.svg)](https://build.brkn.lol/badge/obs-cli)
+
 `obs-cli` is a command-line interface for OBS Studio.
 
 It allows you to control OBS Studio from the command line, making it easier to
